@@ -1,0 +1,18 @@
+Controlled (single open) → parent controls one index.
+
+Uncontrolled → each accordion controls itself, many can open.
+
+Hybrid (multiple open, controlled) → parent manages an array of open indexes.
+
+| Feature                        | Controlled Accordion                 | Uncontrolled Accordion            |
+| ------------------------------ | ------------------------------------ | --------------------------------- |
+| **Who owns the state?**        | Parent (`App.jsx`)                   | Each child (`Accordian`)          |
+| **Can multiple open at once?** | No (unless coded for it)             | Yes                               |
+| **Good for**                   | Centralized control (filters, menus) | Independent toggles (FAQs, notes) |
+| **Code complexity**            | Slightly more complex                | Simpler per component             |
+
+✅ In short:
+
+Controlled → Parent is the boss, children just follow instructions. (1 accordion open at a time).
+
+Uncontrolled → Each child is its own boss. (many can be open at once).
